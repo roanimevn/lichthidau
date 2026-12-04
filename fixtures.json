@@ -1,0 +1,20 @@
+{
+  "competition": { "name": "Bundesliga", "initials": "BL", "color": "#d20515", "logo": "" },
+  "fixtures": [
+    { "utc": "2026-12-04T19:30:00Z",
+      "home": { "n": "FC Bayern Munich", "s": "FCB", "c": "#dc052d", "logo": "bayern-munich.png" },
+      "away": { "n": "SC Paderborn 07", "s": "SCP", "c": "#1d4f9c", "logo": "paderborn.png" } },
+    { "utc": "2026-12-05T14:30:00Z",
+      "home": { "n": "RB Leipzig", "s": "RBL", "c": "#c8102e", "logo": "rb-leipzig.png" },
+      "away": { "n": "1. FSV Mainz 05", "s": "M05", "c": "#c3141e", "logo": "mainz.png" } },
+    { "utc": "2026-12-05T14:30:00Z",
+      "home": { "n": "Bayer 04 Leverkusen", "s": "B04", "c": "#111111", "logo": "leverkusen.png" },
+      "away": { "n": "Borussia Mönchengladbach", "s": "BMG", "c": "#0a8a3c", "logo": "gladbach.png" } },
+    { "utc": "2026-12-05T14:30:00Z",
+      "home": { "n": "SC Freiburg", "s": "SCF", "c": "#111111", "logo": "freiburg.png" },
+      "away": { "n": "TSG Hoffenheim", "s": "TSG", "c": "#1961ac", "logo": "hoffenheim.png" } },
+    { "utc": "2026-12-05T14:30:00Z",
+      "home": { "n": "FC Augsburg", "s": "FCA", "c": "#ba3733", "logo": "augsburg.png" },
+      "away": { "n": "FC Köln", "s": "KOE", "c": "#e1001a", "logo": "koln.png" } }
+  ]
+}
